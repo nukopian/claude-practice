@@ -76,8 +76,10 @@ Why: one copy of the practice can't drift. Three copies did, within days.
   `TODO.md`, or are done at once.
 - **`TODO.md` never reaches `main`.** A release waits until the file is
   gone: each task done, or, to outlast the release, a feature moved word
-  for word into `ROADMAP.md`, or a decision awaiting Iain to a Claude Doc.
-  No GitHub issues for planned work.
+  for word into `ROADMAP.md`, or a decision awaiting Iain to the change
+  record of the roadmap item it concerns, as an open numbered decision.
+  No Claude Docs or GitHub issues for planned work: they sit outside the
+  repository, apart from its history.
 - **A release ends by looking in the other repositories' `TODO.md`** for
   tasks waiting on it, and telling Iain which can now be done. Nothing
   else tells their sessions it has landed.
