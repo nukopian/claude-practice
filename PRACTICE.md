@@ -113,11 +113,9 @@ unfinished list.
   `docs/changes/2026-0007-short-title.md`; its CHANGELOG line, which
   ends "(roadmap 2026-0007)"; commit messages; and a branch for it, such
   as `experiment/2026-0007-short-title`. Another repository's id goes
-  with that repository's name, as "scalar 2026-0001". A project that
-  numbered its items 1, 2, 3 converts each number N to the year it was
-  added and N as a serial (7 added in 2026 is 2026-0007), so the
-  history's "roadmap 7" still reads plainly, and its serials go on from
-  the highest.
+  with that repository's name, as "scalar 2026-0001". Older history's
+  "roadmap 7" means 2026-0007: the projects numbered their items 1, 2, 3
+  before ids had years.
 - **Iain may name an item by its serial alone,** as "26" or "task 26":
   read it as this year's, 2026-0026 in 2026, in the project at hand.
   Where that could mean something else, ask before acting: no such item
@@ -247,3 +245,6 @@ findings are the evidence that the process works.
   tag, and after any history rewrite, before it's pushed. GitHub's secret
   scanning and push protection are on. A leak stops the work like a
   failing test: once history is published, it can't be taken back.
+- **gitleaks gets no new rules now; betterleaks, its successor, does.**
+  Each repository's switch to it is a roadmap item of its own: where a
+  repository has none, offer to add one.

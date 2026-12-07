@@ -20,6 +20,5 @@ kept, and differs from the projects that import it:
   [The process](thoughts/PROCESS.md), the why behind the practice. They
   are his words: change them only when he asks. Projects link to them
   here rather than keeping copies.
-- **Read a document as a PDF after changing it:**
-  `scripts/readme-pdf.sh PRACTICE.md`, or with no arguments for every
-  document. The PDFs are git-ignored.
+- **PDFs here:** `scripts/readme-pdf.sh PRACTICE.md`, or with no
+  arguments for every document.
