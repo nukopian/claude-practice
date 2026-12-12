@@ -183,6 +183,11 @@ found.
   release, protected, and moves only at a release, by a fast-forward to
   `develop`, with the tag on it. Releases come often, at the close of a
   run of work, after a wash-up. Ask Iain before tagging.
+- **Branches are rebased, not merged.** An experiment branch that pays
+  is rebased onto `develop` and fast-forwarded in, never merged with
+  `--no-ff`: `main` refuses merge commits, so one on `develop` blocks
+  the next release, as it did grammar's v0.5.6. At a release, push
+  `main` before the tag, so a refused push leaves no tag behind.
 - **Conventional commits** (`feat:`, `fix:`, `docs:`, `test:`, `ci:`),
   saying why as well as what. Name the paths to commit; never a bare
   `git add -A`, which takes in whatever lies about.
