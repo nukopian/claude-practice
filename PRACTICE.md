@@ -245,9 +245,10 @@ findings are the evidence that the process works.
 
 - **Every link must resolve,** `#anchor`s included.
 - **PDFs are for reading offline,** built by `scripts/readme-pdf.sh` and
-  git-ignored. After a change to a document, rebuild its PDF and read the
-  changed pages. `TODO.md`, the CHANGELOG and change records have none:
-  they're read as Markdown, and the script refuses them.
+  git-ignored. Iain builds them by hand when he wants them: Claude never
+  builds one, after a change to a document or at a release, unless he
+  asks. `TODO.md`, the CHANGELOG and change records have none: they're
+  read as Markdown, and the script refuses them.
 
 ## Secrets
 

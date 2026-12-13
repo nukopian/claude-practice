@@ -20,5 +20,6 @@ kept, and differs from the projects that import it:
   [The process](thoughts/PROCESS.md), the why behind the practice. They
   are his words: change them only when he asks. Projects link to them
   here rather than keeping copies.
-- **PDFs here:** `scripts/readme-pdf.sh PRACTICE.md`, or with no
-  arguments for every document.
+- **PDFs here,** built by Iain by hand, as the practice says:
+  `scripts/readme-pdf.sh PRACTICE.md`, or with no arguments for every
+  document.
