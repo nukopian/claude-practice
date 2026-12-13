@@ -43,7 +43,7 @@ build() {
 }
 
 if [ $# -eq 0 ]; then
-	for doc in "$root"/README.md "$root"/PRACTICE.md "$root"/thoughts/*.md; do
+	for doc in "$root"/README.md "$root"/PRACTICE.md "$root"/VOICE.md "$root"/thoughts/*.md; do
 		build "$doc" "${doc%.md}.pdf"
 	done
 else

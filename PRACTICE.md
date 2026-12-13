@@ -237,6 +237,12 @@ findings are the evidence that the process works.
 - **A feature isn't done until its documentation is.** A change to what a
   project does, has measured or will do next updates its documents in the
   same commit.
+- **Documents are written in Iain's voice,** as [VOICE.md](VOICE.md)
+  describes, imported here so every session reads it. When Iain rewrites
+  a sentence Claude drafted, the pair goes into its Before and after.
+
+  @VOICE.md
+
 - **Every link must resolve,** `#anchor`s included.
 - **PDFs are for reading offline,** built by `scripts/readme-pdf.sh` and
   git-ignored. After a change to a document, rebuild its PDF and read the
