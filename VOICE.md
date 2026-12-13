@@ -62,15 +62,28 @@ this file should be fixed.
 - **No summary at the end** that repeats what was said. Close on the
   idea that matters most.
 
+## Guides
+
+A how-to or guide is warm, accessible and engaging: written for someone
+learning from scratch, as an invitation rather than a specification.
+Settled on 2026-12-13, for grammar's guide (grammar 2026-0033):
+
+- **The reader is "you",** in the present tense.
+- **Contractions are used freely:** "you'll", "it's", "doesn't". The
+  essay's rarity of them is for reflective prose.
+
+Everything else here still applies: plain words, no hype, and claims
+backed by evidence, which in a guide means output a test checks.
+
 ## Open questions
 
-The essay is a first-person reflection; most of the documents are
-reference and how-to. These can't be settled from it, and are for Iain
-to decide:
+The essay is a first-person reflection; much of the documents is
+reference. These can't be settled from it, and are for Iain to decide:
 
-1. In a reference or how-to, is the reader "you", in the present tense,
-   as the documents have it now?
-2. Are contractions as rare there as in the essay?
+1. In a reference, is the reader "you", in the present tense, as in a
+   guide?
+2. Are contractions as rare there as in the essay, or as free as in a
+   guide?
 3. The practice's own rules open each bullet with a bold lead-in. Is
    that house style for rule lists, or a habit to drop?
 4. Is the serial comma's split, none in short lists and one in long
