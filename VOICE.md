@@ -75,18 +75,25 @@ Settled on 2026-12-13, for grammar's guide (grammar 2026-0033):
 Everything else here still applies: plain words, no hype, and claims
 backed by evidence, which in a guide means output a test checks.
 
+## References
+
+A reference is in the guide's register, so that a reader moving between
+the two doesn't notice a change of voice. Settled on 2026-12-27, for
+grammar's reference (grammar 2026-0039):
+
+- **The present tense, with contractions as free as in a guide.**
+- **"You" is for what the reader does or chooses:** "write a `regex`, if
+  you need it to backtrack". What a feature does has the feature as its
+  subject: "a `token` never gives anything back".
+
 ## Open questions
 
 The essay is a first-person reflection; much of the documents is
 reference. These can't be settled from it, and are for Iain to decide:
 
-1. In a reference, is the reader "you", in the present tense, as in a
-   guide?
-2. Are contractions as rare there as in the essay, or as free as in a
-   guide?
-3. The practice's own rules open each bullet with a bold lead-in. Is
+1. The practice's own rules open each bullet with a bold lead-in. Is
    that house style for rule lists, or a habit to drop?
-4. Is the serial comma's split, none in short lists and one in long
+2. Is the serial comma's split, none in short lists and one in long
    lists of phrases, deliberate? The essay has two of the latter, such
    as "redirected designs, simplified APIs, and insisted on evidence".
 
