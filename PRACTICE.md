@@ -194,7 +194,7 @@ found.
 - **Claude commits and pushes once a change is done and checked,** and
   Iain reviews it. Commits are signed. Every commit ends with a
   `Co-Authored-By` trailer for the Claude model that worked on it,
-  currently `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+  currently `Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>`.
 - **What changed for users goes into `CHANGELOG.md` under Unreleased in
   the same commit.** Unreleased is never blank: a release leaves
   `Nothing yet.` under it, and the first change after replaces that line.
