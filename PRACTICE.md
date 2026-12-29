@@ -232,6 +232,10 @@ found.
   finding before reporting it, rank the findings, write a failing test
   before each fix, and show that nothing else moved. The most egregious
   findings go into the CHANGELOG, each with what it would have broken.
+  Where a project has a design page, it's reread, as tests can show that
+  the code follows a decision and not that it's still the right one: each
+  decision still stands or is changed with Iain, and a finding that the
+  page didn't foresee may be a rule it lacks.
   The wash-up also checks the roadmap and the README's account of where
   the project stands, and prunes Ideas: list them by id, and Iain
   keeps, promotes (id kept, Serves added) or drops each (deleted, its

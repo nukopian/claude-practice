@@ -57,6 +57,8 @@ release waits.
 - **Against the last release:** benchmarks, and the results and the work
   done on cases that use each exception a change makes.
 - **Dogfooding:** what was rerun, and whether its output changed.
+- **Design:** the design page, if there is one, reread: what still
+  stands, what changed on it, and which exceptions to its rules went.
 - **Reviewed by:** anyone else who looked, up to which commit, and which
   findings were theirs. The wash-up's own fixes are to be among it.
 
