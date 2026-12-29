@@ -171,7 +171,8 @@ an id that sorts and never changes can be searched for years later.
   status is open, in progress, shipped, unreleased, shipped in vX.Y.Z, or
   dropped; a dropped change keeps its record, saying why. The CHANGELOG
   line links it: "(roadmap 2026-0007; [record](docs/changes/….md))".
-- Small fixes need none. `docs/changes/README.md` has the template.
+- Small fixes need none. `docs/changes/README.md` has the template, and
+  a wash-up has [its own](templates/wash-up.md).
 
 Why: the plan and its outcome sit side by side, with the decisions
 that shaped it, so a reader can see what was predicted and what was
@@ -222,6 +223,23 @@ found.
   the project stands, and prunes Ideas: list them by id, and Iain
   keeps, promotes (id kept, Serves added) or drops each (deleted, its
   id named in the commit).
+- **A wash-up keeps a record,** in `docs/changes/` with the project's
+  other records, taking the next id from the roadmap's opening:
+  `2026-0058-wash-up-since-v0.10.2.md`, from
+  [the template](templates/wash-up.md), which a project finds at
+  `../claude-practice/templates/wash-up.md`. Read it when a wash-up starts.
+  - **It's written as the work goes:** a finding goes in with the commit
+    that fixes it, and says why nothing caught it sooner. One gathered at
+    the end loses the false starts, which are what it's for.
+  - **A suspicion that took work to disprove goes in too,** with what was
+    checked and what that did not cover. "It's fine" is worse than
+    nothing, as the next reader will trust it.
+  - **It's finished before the tag, and not edited after,** but for its
+    status, or a line pointing to a later record that proves it wrong.
+    What's found later goes in the next one. A check still failing or
+    running holds up the release; it isn't noted and passed over.
+  - **An outside reviewer sees the code first,** and the record after,
+    or they check its reasoning instead of finding what it missed.
 - **Dogfooding.** Use each library in real programs, and note where it
   fought you. Friction that blocks the work is fixed in the library's
   working copy, left uncommitted, with a task in its `TODO.md`; friction
@@ -230,7 +248,9 @@ found.
   using project a task to take it up after the release.
 
 Why: predictions here have been wrong more than once, and the wash-ups'
-findings are the evidence that the process works.
+findings are the evidence that the process works. Until they had records,
+the findings went when `TODO.md` did, and what had been checked and
+cleared was written down nowhere.
 
 ## Documents
 
