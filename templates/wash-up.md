@@ -54,9 +54,11 @@ release waits.
 
 - **CI:** the commit it ran on, and each platform's result.
 - **Fuzzing:** each target, for how long.
-- **Benchmarks:** against the last release.
+- **Against the last release:** benchmarks, and the results and the work
+  done on cases that use each exception a change makes.
 - **Dogfooding:** what was rerun, and whether its output changed.
-- **Reviewed by:** anyone else who looked, and which findings were theirs.
+- **Reviewed by:** anyone else who looked, up to which commit, and which
+  findings were theirs. The wash-up's own fixes are to be among it.
 
 ## Lessons
 

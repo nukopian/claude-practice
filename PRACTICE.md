@@ -223,6 +223,15 @@ found.
   the project stands, and prunes Ideas: list them by id, and Iain
   keeps, promotes (id kept, Serves added) or drops each (deleted, its
   id named in the commit).
+- **A wash-up's own fixes are reviewed before the tag,** by a session that
+  didn't write them, as they come last and nothing else looks at them. It
+  works in a copy, and reports without fixing. If its findings change the
+  code again, that change alone is reviewed, and so on until a review
+  changes nothing.
+- **A change is compared with the last release,** not only with a switch
+  turned off: what it gives, and the work it takes, on cases that use each
+  thing the change makes an exception for. With a switch, an exception is
+  the same on both sides, so the test can only pass.
 - **A wash-up keeps a record,** in `docs/changes/` with the project's
   other records, taking the next id from the roadmap's opening:
   `2026-0058-wash-up-since-v0.10.2.md`, from
@@ -250,7 +259,10 @@ found.
 Why: predictions here have been wrong more than once, and the wash-ups'
 findings are the evidence that the process works. Until they had records,
 the findings went when `TODO.md` did, and what had been checked and
-cleared was written down nowhere.
+cleared was written down nowhere. grammar's v0.11.0 is why their fixes
+are reviewed: a wash-up fixed a regression for most grammars, and its
+tests passed, but a second session, comparing with v0.10.2, found it was
+still there for the rest.
 
 ## Documents
 
