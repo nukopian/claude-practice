@@ -199,6 +199,19 @@ found.
 - **What changed for users goes into `CHANGELOG.md` under Unreleased in
   the same commit.** Unreleased is never blank: a release leaves
   `Nothing yet.` under it, and the first change after replaces that line.
+- **A library's release says how to take it up.** Its CHANGELOG entry ends
+  with `### Upgrading`: a line for each change that can affect a program,
+  or `Nothing to do.`, so that silence never has to be interpreted. A
+  change adds its line in its own commit. Each line has:
+  - **its kind,** which opens it: **Won't compile**, **Behaves
+    differently**, which nothing will tell the program's author, or
+    **Slower**;
+  - **what to look for** in the program's own code;
+  - **what to write instead,** and how to keep the old behaviour, if there
+    is a way. Run both on the old release and the new before saying so.
+- **A name that's replaced is kept for a minor release at least,** marked
+  `Deprecated:` with what to use instead, so that a program can take up the
+  version first and change its code after.
 - **Credit goes where the work was done:** keep the README's
   Acknowledgements accurate.
 - Each project's `docs/MAINTAINING.md` has the release steps and the git
@@ -255,6 +268,19 @@ found.
   with a workaround becomes an idea in its roadmap. Check a fix by
   reworking the programs with their output unchanged, and leave the
   using project a task to take it up after the release.
+- **A library's release is rehearsed on the programs that use it,** before
+  the tag: each is built on the candidate in a scratch copy, its tests run,
+  and its whole output compared with the version it's on. A program that's
+  some releases behind is rehearsed too, though it isn't moved, so what
+  would break it is found in the release that did it. Read what was
+  skipped: a comparison that didn't run isn't a pass. A private program is
+  never named in a public library's repository: it's "a program that uses
+  this", and its notes stay with it.
+- **A program takes up a version alone, and what's new in it after.** The
+  first commit changes the version, and only the code that has to change,
+  and says what moved in its output. Using something new is a commit of its
+  own, so either can be undone without the other. Where several programs
+  are to move, one goes first, and its commit says what it met.
 
 Why: predictions here have been wrong more than once, and the wash-ups'
 findings are the evidence that the process works. Until they had records,
@@ -262,7 +288,10 @@ the findings went when `TODO.md` did, and what had been checked and
 cleared was written down nowhere. grammar's v0.11.0 is why their fixes
 are reviewed: a wash-up fixed a regression for most grammars, and its
 tests passed, but a second session, comparing with v0.10.2, found it was
-still there for the rest.
+still there for the rest. And a program that stays on an old version falls
+behind quietly: the danger isn't what fails to compile, but what compiles and
+gives another answer. The first rehearsal passed with its comparison skipped,
+which is why the rule says to look.
 
 ## Documents
 
