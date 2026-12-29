@@ -90,25 +90,40 @@ unfinished list.
 
 ## The roadmap
 
-- **`ROADMAP.md` holds what the project means to do:** features and
-  outcomes, not session tasks. **Now** is what's being worked on, at most
-  three items, so it stays a queue, not a fire-hose: each a paragraph,
-  a **Serves:** line, and a link to its change record; another starts
-  only when one ships or goes back to Next. **Next** is decided but not
-  started (what, why, done when). **Later** is meant to be done but not
-  yet planned, in a line or two. **Ideas** might be done, or never: a
-  heading with its id, an **Added:** date and **Size:** line, a line or
-  two, no Serves line, newest last. Most useful first in the others,
-  which the **Serves:** lines help to judge.
+- **`docs/changes/ROADMAP.md` holds what the project means to do:**
+  features and outcomes, not session tasks. It sits beside the change
+  records, as each item that's planned becomes one. These rules are kept
+  here and nowhere else: the page itself says what it is, links here, and
+  gives what its **Serves:** lines can say.
+- **Items come in five groups,** each a `##` heading, always there, and
+  saying "Nothing." when it's empty:
+  - **Now** is what's being worked on, at most three items, so it stays a
+    queue, not a fire-hose: each a paragraph and a link to its change
+    record. Another starts only when one ships or goes back to its lane.
+  - **High priority, Medium priority and Low priority** are lanes of what's
+    meant to be done and isn't started: what, why, done when.
+  - **Ideas** might be done, or never: a heading with its id, an
+    **Added:** date and **Size:** line, a line or two, newest last. They
+    have no Serves or Priority line until they're promoted.
+- **Every item has a priority,** how urgent it is, in a **Priority:** line:
+  a number from 1, the most urgent, to 9, with its band, H for 1 to 3, M for
+  4 to 6 and L for 7 to 9, as `**Priority:** H (1)`. The band is its lane, and
+  the number its place there; two with the same number go by id, the older
+  first. So an item is moved by changing its priority, and then its place to
+  match, with the reason in the commit. An item in Now keeps its priority.
+- **A priority says when, not whether an item is ready.** That's shown by its
+  questions: an item with any still open lists them, numbered D1, D2 and on,
+  each with a recommendation, until its change record is opened and takes them
+  over.
 - **Every item has an id, its year and a serial: `2026-0007`,** in its
   heading (`### 2026-0007. Title`, never a Markdown numbered list, which
   renumbers itself). The year is the year it was added, and the serial
   is four digits, from 0001, starting again each year. It's given when
   the item is added, kept as it moves between groups, and never used
-  again. The roadmap's opening gives the last id allocated ("Last id:
-  2026-0007"): to allocate one, take this year, and add one to the last
+  again. The last one given is `last-id`, in the front matter at the top of
+  the roadmap: to allocate one, take this year, and add one to the last
   serial if its year is this year, or start at 0001 if not, and change
-  that line in the commit that adds the item.
+  `last-id` in the same commit.
 - **The id names the item everywhere:** its heading; its record,
   `docs/changes/2026-0007-short-title.md`; its CHANGELOG line, which
   ends "(roadmap 2026-0007)"; commit messages; and a branch for it, such
@@ -127,40 +142,48 @@ unfinished list.
   **Size:** line, as `**Size:** M (3)`. An item bigger than L is split
   into items that aren't, each with an id of its own and a **Split
   from:** line; the item split is retired, its id named in the commit,
-  as a dropped one's is. The roadmap's opening gives the scale.
+  as a dropped one's is.
 - **An item that can't be done before another says so,** in a
-  **Depends on:** line naming each id. It's never in a group ahead of an
-  item it depends on: moving it forward moves those too, so a chain of
-  them moves together, and they ship first or with it.
+  **Depends on:** line naming each id. What it depends on is at least as
+  urgent, and comes before it on the page: moving an item forward moves
+  those too, so a chain of them moves together, and they ship first or with
+  it.
 - **An item's questions are settled before work on it starts.** They're
-  discussed in the chat, and kept in its record's Decisions, numbered
-  D1, D2 and on: unchecked while open, and checked once settled, with
-  the answer, the date and why. A **Decisions:** line under the record's
-  status sums them up, each settled or open in a few words, so its state
-  shows at a glance. An item moves to Now only once every decision is
-  checked, or Iain agrees to move one still open to another item or
-  task, which the record says. A decision that needs no work of its own
-  is kept in the commit message that records it.
+  discussed in the chat, and kept in its record's Decisions once it has one:
+  unchecked while open, and checked once settled, with the answer, the date
+  and why. A **Decisions:** line under the record's status sums them up, each
+  settled or open in a few words, so its state shows at a glance. An item
+  moves to Now only once every decision is checked, or Iain agrees to move
+  one still open to another item or task, which the record says. A decision
+  that needs no work of its own is kept in the commit message that records
+  it.
 - **When Iain mentions an idea in passing,** offer in one line to add it
   ("add as idea 2026-0008?"), and add it in a `docs:` commit.
 - **It's kept current:** an item leaves when it ships, in the commit that
   adds it to the CHANGELOG, and a change that ships, starts or drops a
   feature updates it in the same commit.
+- **A test holds what a test can,** where the project has one, as
+  `CheckRoadmap` in grammar's `internal/docref` does: that ids aren't used
+  twice or past `last-id`, that a lane, a priority and an item's place agree,
+  and that nothing comes before what it depends on.
 - **It's public, on `main`,** in every release, with a PDF like the other
   documents. What's kept out of the README is kept out of it too.
 
 Why: the CHANGELOG is the past, the README the present, and the roadmap
 the future, so anyone following the project can see what's coming; and
-an id that sorts and never changes can be searched for years later.
+an id that sorts and never changes can be searched for years later. Until
+2026-12-29 the lanes were Next and Later. An item's group was then one
+fact about when it would be done, and its place in the group another, and
+neither said whether it could start.
 
 ## Change records
 
 - **A planned change keeps a record** in `docs/changes/`, named for its
   id and the change: `2026-0007-short-title.md`. A roadmap item's record
-  is opened when it first has a question to settle, or when work on it
-  starts. A `TODO.md` task with steps gets a record too, taking the next
-  id from the roadmap's opening, in the same sequence, though the task
-  never appears there.
+  is opened when its questions are taken up, or when work on it starts. A
+  `TODO.md` task with steps gets a record too, taking the next id after the
+  roadmap's `last-id`, in the same sequence, though the task never appears
+  there.
 - **The plan is written in it when work starts, and isn't edited
   after.** Its **Started:** line gives the date.
 - **What happened is added as the work goes:** the outcome against Done
@@ -238,7 +261,7 @@ found.
   page didn't foresee may be a rule it lacks.
   The wash-up also checks the roadmap and the README's account of where
   the project stands, and prunes Ideas: list them by id, and Iain
-  keeps, promotes (id kept, Serves added) or drops each (deleted, its
+  keeps, promotes (id kept, Serves and Priority added) or drops each (deleted, its
   id named in the commit).
 - **A wash-up's own fixes are reviewed before the tag,** by a session that
   didn't write them, as they come last and nothing else looks at them. It
@@ -250,7 +273,7 @@ found.
   thing the change makes an exception for. With a switch, an exception is
   the same on both sides, so the test can only pass.
 - **A wash-up keeps a record,** in `docs/changes/` with the project's
-  other records, taking the next id from the roadmap's opening:
+  other records, taking the next id after the roadmap's `last-id`:
   `2026-0058-wash-up-since-v0.10.2.md`, from
   [the template](templates/wash-up.md), which a project finds at
   `../claude-practice/templates/wash-up.md`. Read it when a wash-up starts.
