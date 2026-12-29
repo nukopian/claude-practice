@@ -139,7 +139,11 @@ unfinished list.
   a `TODO.md` task's record sharing the sequence.
 - **Every item has a size,** a guess at how much work it is, as a
   T-shirt size and its story points: XS 1, S 2, M 3, L 5, given in a
-  **Size:** line, as `**Size:** M (3)`. An item bigger than L is split
+  **Size:** line, as `**Size:** M (3)`. The points score how complex the
+  item is, and are also a rough ceiling, in hours, on how long it should take
+  Claude, not a person, leaving out time spent waiting for CI or a decision.
+  Where the two disagree, weigh them and judge: time is a guide, and never the
+  only one. An item bigger than L is split
   into items that aren't, each with an id of its own and a **Split
   from:** line; the item split is retired, its id named in the commit,
   as a dropped one's is.
