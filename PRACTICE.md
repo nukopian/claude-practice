@@ -271,7 +271,9 @@ found.
   didn't write them, as they come last and nothing else looks at them. It
   works in a copy, and reports without fixing. If its findings change the
   code again, that change alone is reviewed, and so on until a review
-  changes nothing.
+  changes nothing. The reviewer runs the code, and compares it with the last
+  release. A review by reading alone is welcome beside that one, and doesn't
+  replace it.
 - **A change is compared with the last release,** not only with a switch
   turned off: what it gives, and the work it takes, on cases that use each
   thing the change makes an exception for. With a switch, an exception is
