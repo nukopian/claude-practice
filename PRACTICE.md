@@ -103,8 +103,10 @@ unfinished list.
   - **High priority, Medium priority and Low priority** are lanes of what's
     meant to be done and isn't started: what, why, done when.
   - **Ideas** might be done, or never: a heading with its id, an
-    **Added:** date and **Size:** line, a line or two, newest last. They
-    have no Serves or Priority line until they're promoted.
+    **Added:** date and **Size:** line, and a line or two. One may have a
+    **Priority:** line too: those that do come first, in that order, and the
+    rest after them, newest last. They have no Serves line until they're
+    promoted.
 - **Every item has a priority,** how urgent it is, in a **Priority:** line:
   a number from 1, the most urgent, to 9, with its band, H for 1 to 3, M for
   4 to 6 and L for 7 to 9, as `**Priority:** H (1)`. The band is its lane, and
@@ -264,9 +266,9 @@ found.
   decision still stands or is changed with Iain, and a finding that the
   page didn't foresee may be a rule it lacks.
   The wash-up also checks the roadmap and the README's account of where
-  the project stands, and prunes Ideas: list them by id, and Iain
-  keeps, promotes (id kept, Serves and Priority added) or drops each (deleted, its
-  id named in the commit).
+  the project stands, and prunes Ideas. One with a priority is kept without
+  asking. List the rest by id, and Iain keeps, promotes (id kept, Serves and
+  Priority added) or drops each (deleted, its id named in the commit).
 - **A wash-up's own fixes are reviewed before the tag,** by a session that
   didn't write them, as they come last and nothing else looks at them. It
   works in a copy, and reports without fixing. If its findings change the
