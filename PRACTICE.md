@@ -269,6 +269,11 @@ found.
   the project stands, and prunes Ideas. One with a priority is kept without
   asking. List the rest by id, and Iain keeps, promotes (id kept, Serves and
   Priority added) or drops each (deleted, its id named in the commit).
+- **A wash-up closes work, and isn't a source of new work.** What it finds is
+  fixed in it, however old the fault, and written up in its record, and it
+  ends with the release. A finding isn't left on the roadmap, where it goes
+  stale once its code moves. If one is too big to fix there, ask Iain what to
+  do with it. Hunting for old faults is work for the roadmap.
 - **A wash-up's own fixes are reviewed before the tag,** by a session that
   didn't write them, as they come last and nothing else looks at them. It
   works in a copy, and reports without fixing. If its findings change the
@@ -326,7 +331,9 @@ tests passed, but a second session, comparing with v0.10.2, found it was
 still there for the rest. And a program that stays on an old version falls
 behind quietly: the danger isn't what fails to compile, but what compiles and
 gives another answer. The first rehearsal passed with its comparison skipped,
-which is why the rule says to look.
+which is why the rule says to look. And grammar's wash-ups for v0.14.0 and
+v0.15.0 each found old faults that were put on the roadmap ahead of a planned
+clean-up, which kept it from starting.
 
 ## Documents
 
