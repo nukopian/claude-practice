@@ -5,8 +5,11 @@ Copy what's below the line into the project's `docs/changes/`, as
 starts from. PRACTICE.md's Wash-ups has the rule. A heading with nothing
 under it says "None", so a reader knows that it was asked.
 
-Two to five lines a finding. If it needs more, the commit message or the
-test has it, and the record links to it.
+Write it for someone who has only this page, and doesn't know the code:
+plain English, no shorthand, and every figure with the version it belongs
+to. VOICE.md's Records and changelogs has the rule. Keep a finding short by
+leaving out what the commit message or the test already says, and linking
+to it, never by squeezing its sentences.
 
 ---
 
@@ -20,23 +23,31 @@ test has it, and the record links to it.
 
 **Finished:** 2026-12-29
 
+## Background
+
+What the changes being checked do, in a few sentences, and what any name
+used below means, such as a part of the code or "the draft".
+
 ## Findings
 
 Worst first, numbered F1, F2 and on. Defects, gaps in the tests, and
 documents that were wrong.
 
 - **F1. What was wrong,** and what it would have done to a user. Since
-  when: a commit or a release. Reproduce it with: the shortest case.
-  **Got through because:** what should have caught it, and did not.
-  **Fixed in** <commit>, with the test that now catches it.
+  when: a commit or a release.
+  - **Reproduce it with:** the shortest case.
+  - **Cause:** why it happened.
+  - **Got through because:** what should have caught it, and did not.
+  - **Fixed in** <commit>: what was changed, and the test that now
+    catches it.
 
 ## Suspected and cleared
 
 What took real work to disprove, so that nobody has to do it again.
 
-- **The suspicion,** and why it was plausible. **Checked by:** what was
-  run, or "by reading only". **Not covered:** what the check did not
-  reach.
+- **The suspicion,** and why it was plausible.
+  - **Checked by:** what was run, or "by reading only".
+  - **Not covered:** what the check did not reach.
 
 ## Tried and reverted
 

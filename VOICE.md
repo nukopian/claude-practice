@@ -86,6 +86,21 @@ grammar's reference (grammar 2026-0039):
   you need it to backtrack". What a feature does has the feature as its
   subject: "a `token` never gives anything back".
 
+## Records and changelogs
+
+Change records, changelogs and wash-up reports are engineering artefacts,
+read years later by someone who has only that page. If they don't make
+sense now, they will make less sense then. Settled on 2026-12-31, after
+grammar's wash-up 2026-0070 had to be rewritten:
+
+- **Plain English that's easy to read, with no shorthand.**
+- **Explain a term before using it.** A record opens with a short
+  background, for someone who doesn't know the code.
+- **Say which version each figure belongs to:** "took 10 ms in v0.13.1,
+  and takes 2 seconds now", never "took 2 seconds, for 10 ms".
+- **Give each sentence one idea,** and reread it before committing as
+  someone who has nothing else to go by.
+
 ## Open questions
 
 The essay is a first-person reflection; much of the documents is
