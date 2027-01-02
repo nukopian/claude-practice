@@ -274,6 +274,19 @@ found.
   ends with the release. A finding isn't left on the roadmap, where it goes
   stale once its code moves. If one is too big to fix there, ask Iain what to
   do with it. Hunting for old faults is work for the roadmap.
+- **A wash-up looks for design rot,** and keeps what it sees in its record's
+  Design health: a few figures beside the last release's, such as how tangled
+  the files are, how large the largest is and how many functions are long;
+  which part of the code each finding was in; and anything that was hard to
+  work on. It looks back over the earlier records too, as each one sees only
+  its own findings.
+  - **A clean-up is suggested on evidence:** the same part was at fault in two
+    wash-ups running or in three overall, or a figure has worsened for two
+    releases running. Otherwise it's only noted.
+  - **There's one clean-up idea on the roadmap at most,** which gathers the
+    evidence as it comes, and Iain decides whether and when it's done.
+  - **Only the shape of the code can wait.** A fault is still fixed in the
+    wash-up, as above.
 - **A wash-up's own fixes are reviewed before the tag,** by a session that
   didn't write them, as they come last and nothing else looks at them. It
   works in a copy, and reports without fixing. If its findings change the
@@ -333,7 +346,10 @@ behind quietly: the danger isn't what fails to compile, but what compiles and
 gives another answer. The first rehearsal passed with its comparison skipped,
 which is why the rule says to look. And grammar's wash-ups for v0.14.0 and
 v0.15.0 each found old faults that were put on the roadmap ahead of a planned
-clean-up, which kept it from starting.
+clean-up, which kept it from starting. grammar also grew by nearly half from
+v0.10.2 to v0.17.1, over ten wash-ups, and none of them remarked on it.
+Repeats were at fault in three of those, which nobody saw until the records
+were read together.
 
 ## Documents
 

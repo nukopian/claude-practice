@@ -58,6 +58,20 @@ What took real work to disprove, so that nobody has to do it again.
 - **What remains,** why, and where it's kept: a roadmap id, a gap, or a
   row in the documented differences.
 
+## Design health
+
+How the code's shape is changing, which no single finding shows. PRACTICE.md's
+Wash-ups says when it's enough to suggest a clean-up.
+
+- **Figures,** each for the last release and now: such as the links between
+  files that depend on each other, the lines in all and in the largest files,
+  and the functions of more than 80 lines.
+- **Where the findings were:** each part of the code that had one, and the
+  earlier wash-ups that found it at fault too.
+- **Hard to work on:** anything that took longer than it should have, or that
+  had to be changed in several places.
+- **Suggested:** nothing yet, or a clean-up, with its roadmap id and the evidence.
+
 ## Checks
 
 Results, not links alone, as CI's logs expire. All are green, or the
