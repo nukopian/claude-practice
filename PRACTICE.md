@@ -287,6 +287,16 @@ found.
     evidence as it comes, and Iain decides whether and when it's done.
   - **Only the shape of the code can wait.** A fault is still fixed in the
     wash-up, as above.
+- **The costly checks are made once for a release,** not for each item:
+  the wash-up, the independent review, the long fuzzing, the race detector
+  on every test, and the rehearsal. They look at the release as a whole,
+  and a change made after them means doing some of them again.
+  - **Each item is still checked as it's built:** tests first, the full
+    suite, every benchmark against the last release, planted faults, and
+    what it did to the design.
+  - **An item that reaches deep gets a review of its own** as soon as
+    it's built, as one that changes how grammar matches does, while the
+    reasons behind it are fresh. The record's plan says if it will.
 - **A wash-up's own fixes are reviewed before the tag,** by a session that
   didn't write them, as they come last and nothing else looks at them. It
   works in a copy, and reports without fixing. If its findings change the
@@ -349,7 +359,9 @@ v0.15.0 each found old faults that were put on the roadmap ahead of a planned
 clean-up, which kept it from starting. grammar also grew by nearly half from
 v0.10.2 to v0.17.1, over ten wash-ups, and none of them remarked on it.
 Repeats were at fault in three of those, which nobody saw until the records
-were read together.
+were read together. And the costly checks wait for the release because a review of one item
+can't see how it affects the others, and each item added after one means
+another.
 
 ## Documents
 
